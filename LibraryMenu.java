@@ -30,7 +30,7 @@ public class LibraryMenu {
             System.out.println("================================");
             System.out.println("1. Login");
             System.out.println("2. Exit");
-            int choice = readChoice("Enter your choice: ");
+            int choice = readChoice("a p");
             switch (choice) {
                 case 1:
                     login();
