@@ -160,9 +160,7 @@ public class LibraryMenu {
 
     // ADMIN MENU
     private void adminMenu() {
-
         while (true) {
-
             System.out.println("\n========== ADMIN MENU ==========");
             System.out.println("1. Add User");
             System.out.println("2. View All Users");
@@ -207,43 +205,6 @@ public class LibraryMenu {
 
                 case 8:
                     System.out.println("Admin logged out successfully!");
-                    return;
-
-                default:
-                    System.out.println("Invalid choice!");
-            }
-        }
-    }
-
-
-    // ADD USER MENU
-    private void addUserMenu() {
-
-        while (true) {
-
-            System.out.println("\n========== ADD USER ==========");
-            System.out.println("1. Add Student");
-            System.out.println("2. Add Faculty");
-            System.out.println("3. Add Librarian");
-            System.out.println("4. Back");
-
-            int choice = readChoice("Enter your choice: ");
-
-            switch (choice) {
-
-                case 1:
-                    userOperations.createStudentAccount(sc);
-                    break;
-
-                case 2:
-                    userOperations.createFacultyAccount(sc);
-                    break;
-
-                case 3:
-                    userOperations.createLibrarianAccount(sc);
-                    break;
-
-                case 4:
                     return;
 
                 default:
@@ -531,74 +492,6 @@ public class LibraryMenu {
 
                 case 9:
                     System.out.println("Student logged out successfully!");
-                    return;
-
-                default:
-                    System.out.println("Invalid choice!");
-            }
-        }
-    }
-
-
-    // FACULTY MENU
-    private void facultyMenu(int userId) {
-
-        while (true) {
-
-            System.out.println("\n========== FACULTY MENU ==========");
-            System.out.println("1. View All Books");
-            System.out.println("2. Search Book");
-            System.out.println("3. Borrow Book");
-            System.out.println("4. Return Book");
-            System.out.println("5. Reserve Book");
-            System.out.println("6. View My Borrowed Books");
-            System.out.println("7. View Borrowing History");
-            System.out.println("8. Request New Book");
-            System.out.println("9. View Fine Details");
-            System.out.println("10. Logout");
-
-            int choice = readChoice("Enter your choice: ");
-
-            switch (choice) {
-
-                case 1:
-                    bookOperations.viewAllBooks();
-                    break;
-
-                case 2:
-                    bookOperations.searchBook(sc);
-                    break;
-
-                case 3:
-                    libraryOperations.borrowBook(sc, userId);
-                    break;
-
-                case 4:
-                    libraryOperations.returnBook(sc, userId);
-                    break;
-
-                case 5:
-                    libraryOperations.reserveBook(sc, userId);
-                    break;
-
-                case 6:
-                    libraryOperations.viewMyBorrowedBooks(userId);
-                    break;
-
-                case 7:
-                    libraryOperations.viewBorrowingHistory(userId);
-                    break;
-
-                case 8:
-                    libraryOperations.requestNewBook(sc, userId);
-                    break;
-
-                case 9:
-                    libraryOperations.viewFineDetails(userId);
-                    break;
-
-                case 10:
-                    System.out.println("Faculty logged out successfully!");
                     return;
 
                 default:
